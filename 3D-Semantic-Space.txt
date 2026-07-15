@@ -1,0 +1,31 @@
+3D Semantic Space
+
+  Model is presented with a prompt, the system evaluates the quality of the edges between words using a localized knowledge graph combined with transformer attention weights.
+
+The system calculates the "betweenness centrality" of each word. Each word acts as the crucial bridge between disparate ideas in the knowledge graph. The word that achieves the highest score is designated as the Base Concept (Origin: P = 0.0, R = 0.0).
+
+---
+
+P = Position
+R = Rotation
+
+  - X and Y Axes (Categorical Clustering): Words that share a tight semantic cluster exert a gravitational pull. If the base concept connects to a cluster of words related to a specific potential meaning (e.g., "bank" connecting to "river," "water," "flow"), the base concept's position shifts toward the centroid of that cluster.
+
+ - Z Axis (Temporal Depth): Future-tense concepts are pulled forward into negative Z-space (approaching the observer), while past-tense concepts recede into positive Z-space. This gives the 3D sandbox literal "depth" of time, allowing the model to perceive the chronological horizon of the prompt.
+
+- Define this rotation along the Yaw axis (Y-axis), forming a continuous semantic compass:
+0.0° (Future): Forward-looking, anticipatory.
+90.0° (Present / Positive): Grounded, constructive, active.
+180.0° (Past): Reflective, historical, resolved.
+270.0° (Present / Negative): Grounded, critical, reactive.
+
+- Concepts rarely exist purely in one state. The system should calculate a blended quaternion based on the weighted average of all words in the prompt. Furthermore, we can introduce secondary axes for nuance:
+ 
+  - Pitch (X-axis): Could represent Certainty vs. Ambiguity (e.g., factual statements pitch level, speculative statements pitch upward).
+  - Roll (Z-axis): Could represent Agency (active voice vs. passive voice).
+
+- The Vantage Point: The AI does not just "read" the words; it "looks" at the 3D sandbox from a vantage point determined by the intent of the prompt. If the prompt is a question, the camera might orbit the base concept to view it from all angles. If it is a command, the camera locks onto the present-positive vector (90.0°).
+
+- Raycasting Context: The final meaning is derived by taking a "raycast" or a depth-render of this 3D space. The words that fall within the observer's focal cone, combined with their spatial proximity (P) and their temporal orientation (R), formulate the AI's contextual understanding. The model translates this spatial arrangement back into a sequential, natural language response that aligns perfectly with the user's implicit needs.
+
+This architecture moves AI away from flat probability distributions and into a realm of dimensional awareness. By structuring language physically, we allow the AI to "feel" the weight, direction, and temporal nature of human thought.
