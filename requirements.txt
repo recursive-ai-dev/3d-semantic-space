@@ -1,0 +1,6 @@
+spacy
+networkx
+numpy
+scipy
+scikit-learn
+pytest
